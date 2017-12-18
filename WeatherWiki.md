@@ -1,6 +1,11 @@
-WeatherWiki is a Weather service which uses Twilio SMS and Twilio Voice technology. This service is targeted towards countries with low to zero internet connectivity. 
+WeatherWiki is a Weather service which uses Twilio SMS and Twilio Voice technology. 
+Weather is an important factor which helps people plan their day to day activities. It is important for people like farmers whose livelihood is dependent on the weather conditions.
 
-Weather is an important factor which helps people plan their day to day activities. It is especially important for people whose livelihood is dependent on the weather conditions. For example, in developing countries with low to zero internet connectivity, this service will provide user with the weather condition whenever requested. All the user needs to do is send an SMS stating the city name to the provided number and the user will receive a voice call informing him about the forecast for the day.
+This service is targeted towards areas in India with low to zero internet connectivity.
+One of the major issues facing the Internet segment in India is the lower average bandwidth of internet connections compared to that of developed countries. 
+Text messaging or SMS is very cheap in most parts of the world and can be considered as a solution in for such areas.
+
+All the user needs to do is send an SMS stating the city name to the provided number and the user will receive a voice call informing about the forecast for the day.
 
 Following are the URL's giving detailed information about WeatherWiki:
 
