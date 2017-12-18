@@ -9,7 +9,7 @@ All the user needs to do is send an SMS stating the city name to the provided nu
 
 Following are the URL's giving detailed information about WeatherWiki:
 
-[Interview](https://drive.google.com/drive/folders/1umO9-zZdGv3p3wJ0vT5roj8_blNU6tmk?usp=sharing)
+[Interview](https://github.com/ShreyaR13/FinalProject-WeatherWiki/tree/master/Interview_WeatherWiki)
 
 [Research](https://docs.google.com/presentation/d/1gvu6uD5MGM2MRuXXZBlVf4pAJE-2PGTzZeiE2_5kW4s/edit?usp=sharing)
 
