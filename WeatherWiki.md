@@ -15,9 +15,6 @@ Following are the URL's giving detailed information about WeatherWiki:
 
 [Persona](https://drive.google.com/open?id=1x2NWqVc3qnncmVv2SYtChNzl7fQU2r24)
 
-[Prototype](https://drive.google.com/drive/folders/1xyaqhK8NzvbgiqfhQrsfXX2wr8eRAkk3?usp=sharing)
+[Prototype](https://github.com/ShreyaR13/FinalProject-WeatherWiki/wiki/Prototype-of-the-service)
 
 [Video Pitch](https://drive.google.com/open?id=14YS-RhMQVaad_1aad70tIitIAJXkNvW9)
-
-
-
