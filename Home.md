@@ -7,8 +7,6 @@ Text messaging or SMS is very cheap in most parts of the world and can be consid
 
 All the user needs to do is send an SMS stating the city name to the provided number and the user will receive a voice call informing about the forecast for the day.
 
-Following are the URL's giving detailed information about WeatherWiki:
-
 [Interview](https://github.com/ShreyaR13/FinalProject-WeatherWiki/wiki/Interview)
 
 [Research](https://docs.google.com/presentation/d/1gvu6uD5MGM2MRuXXZBlVf4pAJE-2PGTzZeiE2_5kW4s/edit?usp=sharing)
