@@ -13,7 +13,7 @@ Following are the URL's giving detailed information about WeatherWiki:
 
 [Research](https://docs.google.com/presentation/d/1gvu6uD5MGM2MRuXXZBlVf4pAJE-2PGTzZeiE2_5kW4s/edit?usp=sharing)
 
-[Persona](https://drive.google.com/open?id=1hildLTyi_F1QA-UHhN-aSd-eUcRmEjLT)
+[Persona](https://drive.google.com/open?id=1x2NWqVc3qnncmVv2SYtChNzl7fQU2r24)
 
 [Prototype](https://drive.google.com/drive/folders/1xyaqhK8NzvbgiqfhQrsfXX2wr8eRAkk3?usp=sharing)
 
